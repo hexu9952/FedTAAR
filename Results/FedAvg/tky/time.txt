@@ -1,3 +1,0 @@
-computation:
-server all time:87.115738, server avg time:10.889467all client all time:1596.97654, all client avg time:199.622067one client all time:45.627884, one client avg time:5.703486computation:
-server all time:86.753509, server avg time:10.844189all client all time:1611.766597, all client avg time:201.470825one client all time:46.050456, one client avg time:5.756307
